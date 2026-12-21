@@ -21,7 +21,7 @@ public class SortTypeUI {
     }
 
     public String createLogMessage() {
-        return "Выбран тип сортировки (проверка!): " + type;
+        return "Выбран тип сортировки (проверка. теперь обратная связь!): " + type;
     }
 
     @Override
